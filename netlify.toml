@@ -5,28 +5,26 @@
 [build.environment]
   NODE_VERSION = "22"
 
-# Keep links from past applications working until the CV moves to gvp.fyi.
+# Keep links from past applications working after the CV move.
 [[redirects]]
   from = "/cv/education"
-  to = "/cv"
+  to = "https://gvp.fyi/cv"
   status = 301
 
 [[redirects]]
-  from = "https://grahamvanpelt.dev/cv"
-  to = "https://grahamvanpeltdev.netlify.app/cv"
-  status = 302
+  from = "/cv"
+  to = "https://gvp.fyi/cv"
+  status = 301
   force = true
 
 [[redirects]]
-  from = "https://grahamvanpelt.dev/resume/GrahamVanPelt_CV.pdf"
-  to = "https://grahamvanpeltdev.netlify.app/resume/GrahamVanPelt_CV.pdf"
-  status = 302
+  from = "/resume/GrahamVanPelt_CV.pdf"
+  to = "https://gvp.fyi/cv"
+  status = 301
   force = true
 
-# Netlify already redirects www to the apex. Scope these rules to the apex
-# so the netlify.app copy can still serve the CV, its PDF, and its assets.
 [[redirects]]
-  from = "https://grahamvanpelt.dev/*"
+  from = "/*"
   to = "https://gvp.fyi/"
   status = 301
   force = true
